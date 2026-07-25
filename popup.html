@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>拼多多订单导出</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="panel">
+      <header class="header">
+        <h1>订单导出</h1>
+      </header>
+
+      <form id="exportForm" class="form">
+        <label class="field">
+          <span>开始日期</span>
+          <input id="startDate" type="date">
+        </label>
+
+        <label class="field">
+          <span>结束日期</span>
+          <input id="endDate" type="date">
+        </label>
+
+        <label class="field">
+          <span>订单状态</span>
+          <select id="statusFilter">
+            <option value="" selected>全部状态</option>
+            <option value="交易成功">交易成功</option>
+            <option value="已签收，待确认收货">已签收，待确认收货</option>
+            <option value="待评价">待评价</option>
+            <option value="退款成功">退款成功</option>
+            <option value="待付款">待付款</option>
+            <option value="待发货">待发货</option>
+          </select>
+        </label>
+
+        <button id="exportButton" type="submit">导出 CSV</button>
+      </form>
+
+      <p id="status" class="status" role="status">打开拼多多订单页后点击导出。</p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

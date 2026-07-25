@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "拼多多订单导出",
+  "version": "1.1.0",
+  "description": "从拼多多移动端订单列表页导出订单 CSV。",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://mobile.yangkeduo.com/orders.html*"
+  ],
+  "action": {
+    "default_title": "导出拼多多订单",
+    "default_popup": "popup.html"
+  }
+}
